@@ -41,7 +41,8 @@ git push origin main   # that IS the deploy
   `og:image` and the Apple touch icon, where crawlers are happier with PNG.
 - **`/resume` is a redirect, not a rewrite.** GitHub Pages has no rewrite engine;
   a folder with `index.html` is the only supported way.
-- **Projects section = GATEwise, AI Project Mentor, Pengu, in that order.** ProductiVize, TDS
+- **Projects section = GATEwise, AI Project Mentor, TDS Data Analyst Agent, in that order.** Pengu
+  stays online but is not featured here or in the sitemap (since 2026-12-23). ProductiVize, TDS
   Virtual TA and Hypertrophy Systems were removed on purpose. Don't re-add them.
 - **No X link while X is parked** (since 2026-12-23), and no resume button.
 - **Contact email is `mahesh@mahesahoo.com`** (since 2026-12-04), on the page and
